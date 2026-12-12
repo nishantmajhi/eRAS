@@ -1,0 +1,10 @@
+# The sign-in page at / is the only public page. Everything below needs a
+# signed-in account, and its pages are also marked noindex, nofollow.
+User-agent: *
+Disallow: /admin/
+Disallow: /teacher/
+Disallow: /student/
+Disallow: /attendance/
+Disallow: /auth/
+Disallow: /template/
+Disallow: /logout.php

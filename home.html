@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <title>eRAS | Mechi Multiple Campus</title>
+    <meta name="description" content="The electronic attendance register of Mechi Multiple Campus. Teachers record, correct and print class attendance; students see their own record." />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="eRAS" />
+    <meta property="og:title" content="eRAS | Mechi Multiple Campus" />
+    <meta property="og:description" content="The electronic attendance register of Mechi Multiple Campus. Teachers record, correct and print class attendance; students see their own record." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="eRAS | Mechi Multiple Campus" />
+    <meta name="twitter:description" content="The electronic attendance register of Mechi Multiple Campus. Teachers record, correct and print class attendance; students see their own record." />
+
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="./assets/css/theme.css" />
+
+    <script src="home.js"></script>
+  </head>
+  <body>
+    <main>
+      <figure>
+        <img src="./assets/img/TU-Logo.svg.png" alt="TU Logo" />
+        <figcaption>Mechi Multiple Campus</figcaption>
+      </figure>
+      <form method="POST">
+        <input type="hidden" name="csrf_token" value="{{CSRF_TOKEN}}" />
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="username"
+          required
+          autofocus
+        />
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="password"
+          required
+        />
+        <button type="submit">Login</button>
+      </form>
+    </main>
+  </body>
+</html>
